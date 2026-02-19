@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="games">
+    <meta name="description" content="valve">
+    <title>VALVe</title>
+    <link rel="stylesheet" href="externo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+    main {
+        align-self: center;
+        width: 700px;
+    }
+    #redirect {
+        display: block;
+        text-transform: uppercase;
+        width: 320px;
+        padding: 15px 40px;
+        border-radius: 7px;
+        font-size: 20px;
+        line-height: 1;
+        letter-spacing: 0.03em;
+        text-align: center;
+        color: #fff;
+        position: relative;
+        background: #2b74ff;
+    }
+    .functions div p {
+        display: block;
+        font-size: 5px;
+    }
+    .image-text {
+        display: flex;
+        justify-content: center;
+        text-align: justify;
+    }
+    .image-text img {
+        margin: 15px;
+    }
+    #SteamBackground {
+        z-index: -1;
+        object-fit: cover;
+        opacity: 15%;
+        position: fixed;
+        width: 100vw;
+        top: 0;
+        height: 100vh;
+    }
+</style>
+</head>
+<body>
+    <header style="background-color: #000b1a;">
+        <img src="steamlogo.png" width="12%">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="steam.html">Steam</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about" class="info">
+            <h2>About Steam:</h2>
+            <div class="image-text">
+                <p>Steam is a game platform created by VALVe with the objective of being the main hub for all games. Currently, Steam has more than 30.000 games available of all genres with exclusive discounts, automatic updates and other advantages.<br><br>
+                <a href="https://steamcommunity.com/" style="text-decoration: none;">
+                    <button id="redirect">Download Steam</button>
+                </a></p>
+            </div>
+        </section>
+        <section id="community" class="info">
+            <h2>Community</h2>
+            <div class="image-text">
+                <p>Meet new people, join groups, create clans and alot more! With over 100 million users, the fun never ends.<br><br>
+                <a href="https://steamcommunity.com/" style="text-decoration: none;">
+                    <button id="redirect">Steam Community</button>
+                </a></p>
+                <img width="50%" src="steamcommunity.png">
+            </div>
+        </section>
+        <section id="console" class="info">
+            <h2>Hardware</h2>
+            <div class="image-text" >
+                <img width="50%" src="steamhardware.png">
+                <p>We created the steam deck and the headset to make gaming portable while remaining high quality.<br><br>
+                <a href="https://store.steampowered.com/search/?category1=993" style="text-decoration: none;" style="text-align: right;">
+                    <button id="redirect" style="float: right;">Products</button>
+                </a></p>
+            </div>
+        </section>
+        <section id="functions" class="info">
+            <br><h2>Other Functions</h2>
+            <div>
+                <h3>Chat<br></h3><p>Speak with friends or in voice and text channels without leaving Steam. You can send gifs, videos, tweets, etc...</p>
+                <h3>Multiple Devices<br></h3><p>Steam can be accessed in iOS, Android and also the main computer app.</p>
+                <h3>Multilingual<br></h3><p>Creating a global community is important to us, and that is why our app is available in more than 28 languages and more in the near future</p>
+                <h3>Early Access<br></h3><p>Discover, play and integrate yourself in games during their evolution. Be the first to see what's coming and become part of the creative process</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h>© 2026 VALVe Corporation. All rights reserved. All trademarks are property of their respective
+        owners in the U.S.A and other countries. VAT included in all prices where applicable.</h>
+    </footer>
+    <img src="steambackground.jpg" id="SteamBackground">
+</body>
+</html>
